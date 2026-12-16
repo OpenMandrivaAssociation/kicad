@@ -1,7 +1,7 @@
 sources:
-  kicad-10.0.8.tar.gz: 39d3ed12c8d95b4520e89d3330cb540300154f17
-  kicad-doc-10.0.8.tar.gz: d0e2a93c534ad8df969bfe67095d8c478805f161
-  kicad-templates-10.0.8.tar.gz: eab3c8af9b2a8bbd709f02376299ec646c8b2b0d
-  kicad-symbols-10.0.8.tar.gz: 4bbd3dfe4b8a63edbaf5fcdbf0e0749fcb41c429
-  kicad-footprints-10.0.8.tar.gz: f596441928ea70a175807ce0d21be4dc1216b14f
-  kicad-packages3D-10.0.8.tar.gz: 5f2b860551c5a45b41ff09e7b9869dad46f4d1bb
+  kicad-10.0.9.tar.gz: 7494b3be67891c720a25bc3f929fdc510f99a2ac
+  kicad-doc-10.0.9.tar.gz: 2e4f1d03fdce022ab238741acbc0dca5bdef5cb6
+  kicad-templates-10.0.9.tar.gz: 7e9943509f144d02c9058e5a59662a3307488ccf
+  kicad-symbols-10.0.9.tar.gz: 7a31c249f4d31cc50348ba90a7eef3328da4b3b4
+  kicad-footprints-10.0.9.tar.gz: a622e2dae47c797b2482a52804ad0081a46487e9
+  kicad-packages3D-10.0.9.tar.gz: 5157385c482c3872b38c048023a87f43cf8072e1
