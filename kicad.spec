@@ -40,6 +40,8 @@ BuildRequires:	pkgconfig(glew)
 BuildRequires:	pkgconfig(glm)
 BuildRequires:	pkgconfig(glib-2.0)
 BuildRequires:	pkgconfig(gtk+-3.0)
+# Boost.Locale's CMake config looks up the ICU libraries.
+BuildRequires:	pkgconfig(icu-uc)
 BuildRequires:	pkgconfig(libcurl)
 BuildRequires:	pkgconfig(libgit2)
 BuildRequires:	pkgconfig(libsecret-1)
